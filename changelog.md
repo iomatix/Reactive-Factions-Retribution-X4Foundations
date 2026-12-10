@@ -9,7 +9,7 @@
 - TODO: Changeable evaluation cooldown values in the mod menu + **stacking rep bonuses/penalties and applying them to the evaluation event instead of instantly.**
 - TODO: Button to trigger evaluation manually.
 
-## Reactive Factions: Retribution — Version 2.4.6
+## Reactive Factions: Retribution — Version 2.4.6 & 2.4.7
 
 ### Gameplay & Geopolitical Immersion
 - **Refactored Rival Reaction Formulas:** Factions now react with realistic geopolitical outrage. Helping a faction that is already your close ally will now draw the harshest backlash from their enemies, rather than the previous counter-intuitive behavior.
@@ -28,6 +28,7 @@
 - **Engine Crash & Syntax Fix:** Removed unsupported mathematical symbols that caused silent script syntax errors in the X4 engine log.
 - **Comprehensive Memory Optimization:** Added deep variable cleanups across all script cues, preventing lingering background memory bloat during long playthroughs.
 - **Legacy Patch Fixes:** Fixed credit reward discrepancies in historical update notices and updated the logbook notification to version 2.4.6.
+- **Plot-Lock Property Lookup Fix:** Replaced invalid `.hasrelation.locked` checks with native `.isrelationlocked` across reputation cues, eliminating `Property lookup failed` log spam and enforcing storyline relation locks.
 
 ## 2.4.0 - 2.4.5 - Support Update & Fixes
 - **Fixed** expection from math log function.
