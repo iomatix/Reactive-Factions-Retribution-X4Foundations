@@ -589,9 +589,9 @@
 
                                     <!-- Friendship Factors -->
                                     <set_value name="$RawMainRel" exact="$FactionMain.relationto.{faction.player}" />
-                                    <do_if value="abs($RawMainRel) gt 0.000001">
+                                    <do_if value="$RawMainRel gt 0.000001">
                                         <set_value name="$RelationFriendshipFactor"
-                                            exact="(10*log(1000*abs($RawMainRel))/log(10))/$RelationTreshhold" />
+                                            exact="(10*log(1000*$RawMainRel)/log(10))/$RelationTreshhold" />
                                     </do_if>
                                     <do_else>
                                         <set_value name="$RelationFriendshipFactor" exact="0.0" />
@@ -733,9 +733,9 @@
                                                     <set_value name="$RelationDislikeFactor" exact="0.0" />
                                                 </do_else>
 
-                                                <do_if value="abs($RawFriendRel) gt 0.000001">
+                                                <do_if value="$RawFriendRel gt 0.000001">
                                                     <set_value name="$RelationFriendshipFactor"
-                                                        exact="(10*log(1000*abs($RawFriendRel))/log(10))/$RelationTreshhold" />
+                                                        exact="(10*log(1000*$RawFriendRel)/log(10))/$RelationTreshhold" />
                                                 </do_if>
                                                 <do_else>
                                                     <set_value name="$RelationFriendshipFactor" exact="0.0" />
@@ -866,7 +866,7 @@
 
                             <!-- Native safe float power base 10 -->
                             <set_value name="$RepValue"
-                                exact="(10^(abs($UIRepValue)/10) / 1000) * (if ($UIRepValue lt 0) then -1 else 1)" />
+                                exact="(10.0^(abs($UIRepValue) / 10.0) / 1000.0) * (if ($UIRepValue lt 0) then -1.0 else 1.0)" />
 
                             <do_if
                                 value="$UIRelationDivisor gt 1 and (($OldUIRepValue lt $UIRelationDivisorRange) and ($OldUIRepValue gt (-1*$UIRelationDivisorRange)))">
@@ -880,7 +880,7 @@
                                     text="'[ReactiveFactionsRetribution LOG] ' + player.age + '; ' + ' Calculated RepValue: ' + $RepValue + '.'"
                                     output="$isDebug" append="true" />
                             </do_if>
-                            <set_value name="$RepValuePossibleChange" exact="$RepValue" />
+                            <set_value name="$RepValuePossibleChange" exact="abs($RepValue)" />
 
                             <do_if value="$isAmplitudeExperimental == true">
                                 <set_value name="$RepValuePossibleChange"

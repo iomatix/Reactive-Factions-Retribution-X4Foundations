@@ -1,5 +1,5 @@
 ==================================== ******** =================================================================================================================
-				     2.4.6 & 2.4.7 - Maintenance Update & Mandatory Fixes
+				     2.4.6 - 2.4.8 - Maintenance Update & Mandatory Fixes
 ==================================== ******** =================================================================================================================
 ### Gameplay & Geopolitical Immersion
 - **Refactored Rival Reaction Formulas:** Factions now react with realistic geopolitical outrage. Helping a faction that is already your close ally will now draw the harshest backlash from their enemies, rather than the previous counter-intuitive behavior.
@@ -19,6 +19,9 @@
 - **Comprehensive Memory Optimization:** Added deep variable cleanups across all script cues, preventing lingering background memory bloat during long playthroughs.
 - **Legacy Patch Fixes:** Fixed credit reward discrepancies in historical update notices and updated the logbook notification to version 2.4.6.
 - **Plot-Lock Property Lookup Fix:** Replaced invalid `.hasrelation.locked` checks with native `.isrelationlocked` across reputation cues, eliminating `Property lookup failed` log spam and enforcing storyline relation locks.
+- **Fixed +20 Reputation Threshold Stalling:** Fixed integer division in the UI-to-float amplitude cap formula (`CalculatePossibleValueRepChange`) that truncated reputation bonuses above +20 and widened downward penalty caps at the +20/+19 promotion boundary.
+- **Fixed Negative Relation Friendship Scaling:** Prevented negative (non-enemy) standings with a target faction from being treated as positive friendship in both bonus and rival penalty calculations.
+- **Amplitude Cap & Menu Defaults Fix:** Ensured non-experimental amplitude caps always evaluate as positive deltas and aligned `isAmplitudeExperimental` / `isAmplitudeRelative` menu defaults with `ReactiveMain` (`true`).
 ==================================== ******** =================================================================================================================
 				     2.4.0-2.4.5 - Support Update & Fixes
 ==================================== ******** =================================================================================================================

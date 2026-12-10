@@ -1001,8 +1001,8 @@
                                 $checked = md.ReactiveMain.ReactiveInit.$isAmplitudeExperimental,
                                 $col = 2,
                                 $width = 'Helper.standardButtonHeight', $height = 'Helper.standardButtonHeight',
-                                $default = false,
-                                $mouseOverText = {2005311642,1005} + '\n' + {2005311642,899} + ' ' + 'False',
+                                $default = true,
+                                $mouseOverText = {2005311642,1005} + '\n' + {2005311642,899} + ' ' + 'True',
                                 $onClick = OnSMOSCheckboxChange
                             ]" />
 
@@ -1016,8 +1016,8 @@
                                 $checked = md.ReactiveMain.ReactiveInit.$isAmplitudeRelative,
                                 $col = 2,
                                 $width = 'Helper.standardButtonHeight', $height = 'Helper.standardButtonHeight',
-                                $default = false,
-                                $mouseOverText = {2005311642,1006} + '\n' + {2005311642,899} + ' ' + 'False',
+                                $default = true,
+                                $mouseOverText = {2005311642,1006} + '\n' + {2005311642,899} + ' ' + 'True',
                                 $onClick = OnSMOSCheckboxChange
                             ]" />
 
